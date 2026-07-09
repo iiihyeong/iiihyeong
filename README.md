@@ -9,7 +9,7 @@
 ### 🔬 About me
 
 - 🎓 B.S. in Applied Statistics, double major in Computer Science — Yonsei University
-- 🤖 Interested in **large language models &amp; post-training** (SFT, alignment), **RAG**, and **diffusion models**
+- 🤖 Interested in **large language models &amp; post-training** (SFT, alignment) and **RAG**.
 - 📊 Driven by the connection between statistical thinking and machine learning
 
 ### 📄 Featured work
