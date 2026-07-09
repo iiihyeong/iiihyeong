@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Jaehyeong Choi 👋</h1>
+
 
 <p align="center">
   Applied Statistics &amp; Computer Science @ Yonsei University · Aspiring AI Researcher
@@ -29,7 +29,7 @@
 
 ### 📫 Contact
 
-- 📧 Email: <!-- [your email] -->
+- 📧 Email: iiihyeong
 - 💼 LinkedIn: <!-- [your LinkedIn URL] -->
 
 <!--
